@@ -47,7 +47,7 @@ export const IMAGE_PATHS = {
       isTemporary: false,
     } satisfies ImageAsset,
     "7-ton": {
-      src: "/images/vehicles/7-ton-truck.jpg",
+      src: "/images/vehicles/7-ton-pickup.jpeg",
       alt: "7 Ton Pickup heavy-duty cargo truck with cage body",
       isTemporary: false,
     } satisfies ImageAsset,
